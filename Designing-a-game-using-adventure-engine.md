@@ -13,19 +13,18 @@ adventure-engine follows the following structure:
 
 [Back to top](#introduction)
 
-### Information
+## Information
 Simply enough, this section assigns variables based on information such as name, creator, description, etc. This section starts with a `--information` tag and ends with a `--end` tag. Each variable is separated with a newline, as the program interprets the structure file line by line.
 
-### Rooms
+## Rooms
 Rooms (or nodes) are defined based on the order they are defined (for example, the room defined at the top has a location number of "1", the next room defined has a location number of "2", and so on. The room declarations start with the `--rooms` tag and ends with the `--end` tag.
 
 Rooms are defined with the following structure:
 
 `["Room Name","Room Description"]`
 
-### Connections (roomlinks)
-Once all the rooms are defined, the program will check to see what connections between two nodes should be made.
-
+## Connections (roomlinks)
+Once all the rooms are defined, the program will check to see what connections between two nodes. Connect 
 [Back to top](#introduction)
 
 ## Sample file
